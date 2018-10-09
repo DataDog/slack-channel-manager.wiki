@@ -22,4 +22,14 @@ You should be added to a new private channel created by the Channel Manager bot 
 
 Getting a list of active managed channels is useful to see who is using the bot and which non-admin users are participating in private channels. It also allows you to manually join and archive private channels made by others. To get a list of all active managed private channels, either type `list` or click the **List active private channels** button in the `help` menu. You will see a paginated list of channels where you can perform actions on each one or navigate the pages using the **Next Page** and **Prev Page** buttons.
 
-<img src="https://user-images.githubusercontent.com/2187906/46695787-77546d00-cbde-11e8-933f-92a3e8360cae.png" alt="List active private channels" width=500>
+<img src="https://user-images.githubusercontent.com/2187906/46695787-77546d00-cbde-11e8-933f-92a3e8360cae.png" alt="List active private channels" width=500 />
+
+You can also supply a set of space separated keywords to the `list` command to run a search against the **channel names** and **organizations** in the managed database.
+
+<img src="https://user-images.githubusercontent.com/2187906/46696302-de265600-cbdf-11e8-90af-0262d9e1bac9.png" alt="Channel list query" width=500 />
+
+### Turning an unmanaged (manually created) private channel into a managed one
+
+When first installing the app to a workspace, you might want the Channel Manager to start managing private channels that were manually created before the app's existence. To do so, invite the Channel Manager *role account* (the Slack user account that installed the app to the workspace, **NOT** the bot user) to the private channel. Naturally, if you want the Channel Manager to stop managing a channel, simply kick them from the channel.
+
+<img src="https://user-images.githubusercontent.com/2187906/46701109-a5d94480-cbec-11e8-93ef-8684c3547ab3.png" alt="Manage manually created channel" width=700 />
