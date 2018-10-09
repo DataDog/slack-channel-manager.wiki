@@ -33,3 +33,9 @@ You can also supply a set of space separated keywords to the `list` command to r
 When first installing the app to a workspace, you might want the Channel Manager to start managing private channels that were manually created before the app's existence. To do so, invite the Channel Manager *role account* (the Slack user account that installed the app to the workspace, **NOT** the bot user) to the private channel. Naturally, if you want the Channel Manager to stop managing a channel, simply kick them from the channel.
 
 <img src="https://user-images.githubusercontent.com/2187906/46701109-a5d94480-cbec-11e8-93ef-8684c3547ab3.png" alt="Manage manually created channel" width=700 />
+
+### Automatically expiring managed private channels
+
+Accumulating a lot of active private channels in a public Slack workspace can lead to headaches for workspace administrators. Thus, every managed channel has an expiry date after which the Channel Manager will automatically archive the channel. A week before auto-expiry, the Channel Manager will notify all members of the channel with an auto-expiry warning. This warning allows users to extend the channel's lifetime by a week if desired.
+
+![Channel auto-expiry](https://user-images.githubusercontent.com/2187906/46701517-f309e600-cbed-11e8-8489-0ca884792959.png)
