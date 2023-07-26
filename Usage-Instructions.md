@@ -39,3 +39,7 @@ When first installing the app to a workspace, you might want the Channel Manager
 Accumulating a lot of active private channels in a public Slack workspace can lead to headaches for workspace administrators. Thus, every managed channel has an expiry date after which the Channel Manager will automatically archive the channel. A week before auto-expiry, the Channel Manager will notify all members of the channel with an auto-expiry warning. This warning allows users to extend the channel's lifetime by a week if desired.
 
 ![Channel auto-expiry](https://user-images.githubusercontent.com/2187906/46701517-f309e600-cbed-11e8-8489-0ca884792959.png)
+
+### Unarchive a channel
+
+You use the command `list_archived [search term]` to list archived private channels that contain the search term and restore the channel.
